@@ -24,6 +24,7 @@ const showWinner = (userWin, userChoice, compChoice) => {
     userScorePra.innerText = userScore;
     msg.innerText = `You Win! Your ${userChoice} beats ${compChoice}`;
     msg.style.backgroundColor = "green";
+    msg.style.color = "white";
   } else {
     compScore++;
     compScorePra.innerText = compScore;
